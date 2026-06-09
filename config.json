@@ -1,0 +1,6 @@
+{
+    "benchmark_service": "http://13.210.49.57:8084/slt",
+    "check_interval_seconds": 900,
+    "retry_count": 3,
+    "description": "Community benchmark data endpoint for performance comparison baselines"
+}
